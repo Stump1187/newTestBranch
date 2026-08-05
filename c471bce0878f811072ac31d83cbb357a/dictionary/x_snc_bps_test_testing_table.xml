@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="fb913424878f811072ac31d83cbb3546" label="Testing Table" max_length="40" name="x_snc_bps_test_testing_table" type="collection">
+        <element label="Test Ref" max_length="32" name="test_ref" reference="sys_user" type="reference"/>
+        <element label="Testing" max_length="40" name="u_testing" type="boolean"/>
+        <index name="index">
+            <element name="test_ref"/>
+        </index>
+    </element>
+</database>
